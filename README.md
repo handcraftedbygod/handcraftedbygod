@@ -1,9 +1,5 @@
 <div align="center">
 
-![spinning donut](donut.gif)
-
-[![interactive version](link.svg)](https://handcraftedbygod.github.io/ascii-donut/)
-
 <br>
 
 ![banner](banner.svg)
